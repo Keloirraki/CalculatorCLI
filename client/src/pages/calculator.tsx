@@ -9,9 +9,6 @@ export default function CalculatorPage() {
           <h1 className="text-3xl font-bold text-foreground mb-3" data-testid="heading-title">
             Calculator
           </h1>
-          <p className="text-muted-foreground text-lg" data-testid="text-subtitle">
-            Modern Calculator App
-          </p>
         </div>
 
         <Calculator />
