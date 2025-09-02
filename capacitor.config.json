@@ -1,0 +1,17 @@
+{
+  "appId": "com.calculator.app",
+  "appName": "Calculator",
+  "webDir": "dist/public",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": null,
+      "keystoreAlias": null
+    }
+  },
+  "ios": {
+    "scheme": "Calculator"
+  }
+}
