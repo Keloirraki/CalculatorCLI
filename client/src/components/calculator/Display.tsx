@@ -7,7 +7,7 @@ interface DisplayProps {
 
 export default function Display({ displayValue, currentOperation, hasError, errorMessage }: DisplayProps) {
   return (
-    <div className="display rounded-lg p-4 mb-4 min-h-[80px] flex flex-col justify-between" data-testid="calculator-display">
+    <div className="display rounded-2xl p-6 mb-6 min-h-[100px] flex flex-col justify-between" data-testid="calculator-display">
       {/* Current Operation Display */}
       <div className="text-right">
         <span 
@@ -21,7 +21,7 @@ export default function Display({ displayValue, currentOperation, hasError, erro
       {/* Main Result Display */}
       <div className="text-right">
         <span 
-          className="text-3xl font-bold text-foreground font-mono break-all" 
+          className="text-4xl font-bold text-foreground font-mono break-all" 
           data-testid="text-result"
         >
           {displayValue}

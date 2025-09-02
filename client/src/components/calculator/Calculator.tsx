@@ -50,7 +50,7 @@ export default function Calculator() {
   }, [calculator]);
 
   return (
-    <div className="bg-card rounded-lg shadow-xl p-6 border border-border" data-testid="calculator-container">
+    <div className="calculator-container rounded-2xl p-8" data-testid="calculator-container">
       <Display
         displayValue={calculator.displayValue}
         currentOperation={calculator.currentOperation}

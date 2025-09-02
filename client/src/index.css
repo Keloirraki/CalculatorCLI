@@ -3,82 +3,120 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(210, 40%, 98%);
-  --foreground: hsl(222.2, 84%, 4.9%);
+  /* Native calculator colors - light theme */
+  --background: hsl(0, 0%, 96%);
+  --foreground: hsl(0, 0%, 13%);
   --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(222.2, 84%, 4.9%);
+  --card-foreground: hsl(0, 0%, 13%);
   --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(222.2, 84%, 4.9%);
-  --primary: hsl(221.2, 83.2%, 53.3%);
-  --primary-foreground: hsl(210, 40%, 98%);
-  --secondary: hsl(210, 40%, 96%);
-  --secondary-foreground: hsl(222.2, 47.4%, 11.2%);
-  --muted: hsl(210, 40%, 96%);
-  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
-  --accent: hsl(24.6, 95%, 53.1%);
-  --accent-foreground: hsl(60, 9.1%, 97.8%);
-  --destructive: hsl(0, 84.2%, 60.2%);
-  --destructive-foreground: hsl(210, 40%, 98%);
-  --border: hsl(214.3, 31.8%, 91.4%);
-  --input: hsl(214.3, 31.8%, 91.4%);
-  --ring: hsl(221.2, 83.2%, 53.3%);
+  --popover-foreground: hsl(0, 0%, 13%);
+  
+  /* Calculator specific colors */
+  --primary: hsl(211, 100%, 50%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(0, 0%, 85%);
+  --secondary-foreground: hsl(0, 0%, 13%);
+  --muted: hsl(0, 0%, 93%);
+  --muted-foreground: hsl(0, 0%, 45%);
+  --accent: hsl(25, 95%, 53%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(0, 0%, 88%);
+  --input: hsl(0, 0%, 88%);
+  --ring: hsl(211, 100%, 50%);
+  
+  /* Calculator button colors */
+  --number-bg: hsl(0, 0%, 90%);
+  --number-hover: hsl(0, 0%, 85%);
+  --number-text: hsl(0, 0%, 13%);
+  --operator-bg: hsl(211, 100%, 50%);
+  --operator-hover: hsl(211, 100%, 45%);
+  --operator-text: hsl(0, 0%, 100%);
+  --function-bg: hsl(0, 0%, 75%);
+  --function-hover: hsl(0, 0%, 70%);
+  --function-text: hsl(0, 0%, 13%);
+  --equals-bg: hsl(25, 95%, 53%);
+  --equals-hover: hsl(25, 95%, 48%);
+  --equals-text: hsl(0, 0%, 100%);
+  
   --chart-1: hsl(203.8863, 88.2845%, 53.1373%);
   --chart-2: hsl(159.7826, 100%, 36.0784%);
   --chart-3: hsl(42.0290, 92.8251%, 56.2745%);
   --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
   --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
   --sidebar: hsl(0, 0%, 100%);
-  --sidebar-foreground: hsl(222.2, 84%, 4.9%);
-  --sidebar-primary: hsl(221.2, 83.2%, 53.3%);
-  --sidebar-primary-foreground: hsl(210, 40%, 98%);
-  --sidebar-accent: hsl(210, 40%, 96%);
-  --sidebar-accent-foreground: hsl(222.2, 47.4%, 11.2%);
-  --sidebar-border: hsl(214.3, 31.8%, 91.4%);
-  --sidebar-ring: hsl(221.2, 83.2%, 53.3%);
-  --font-sans: 'Inter', sans-serif;
+  --sidebar-foreground: hsl(0, 0%, 13%);
+  --sidebar-primary: hsl(211, 100%, 50%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(0, 0%, 93%);
+  --sidebar-accent-foreground: hsl(0, 0%, 13%);
+  --sidebar-border: hsl(0, 0%, 88%);
+  --sidebar-ring: hsl(211, 100%, 50%);
+  --font-sans: system-ui, -apple-system, "Segoe UI", "Roboto", "Ubuntu", "Cantarell", "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --font-serif: Georgia, serif;
-  --font-mono: 'Fira Code', monospace;
-  --radius: 0.75rem;
-  --shadow-2xs: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00);
-  --shadow-xs: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00);
-  --shadow-sm: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00), 0px 1px 2px -1px hsl(221.2, 83.2%, 53.3% / 0.00);
-  --shadow: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00), 0px 1px 2px -1px hsl(221.2, 83.2%, 53.3% / 0.00);
-  --shadow-md: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00), 0px 2px 4px -1px hsl(221.2, 83.2%, 53.3% / 0.00);
-  --shadow-lg: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00), 0px 4px 6px -1px hsl(221.2, 83.2%, 53.3% / 0.00);
-  --shadow-xl: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00), 0px 8px 10px -1px hsl(221.2, 83.2%, 53.3% / 0.00);
-  --shadow-2xl: 0px 2px 0px 0px hsl(221.2, 83.2%, 53.3% / 0.00);
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", "Segoe UI Mono", "Liberation Mono", "Menlo", "Monaco", "Consolas", monospace;
+  --radius: 1rem;
+  
+  /* Enhanced shadows for depth */
+  --shadow-2xs: 0px 1px 2px 0px hsl(0, 0%, 0% / 0.05);
+  --shadow-xs: 0px 1px 3px 0px hsl(0, 0%, 0% / 0.1), 0px 1px 2px 0px hsl(0, 0%, 0% / 0.06);
+  --shadow-sm: 0px 1px 3px 0px hsl(0, 0%, 0% / 0.1), 0px 1px 2px 0px hsl(0, 0%, 0% / 0.06);
+  --shadow: 0px 1px 3px 0px hsl(0, 0%, 0% / 0.1), 0px 1px 2px 0px hsl(0, 0%, 0% / 0.06);
+  --shadow-md: 0px 4px 6px -1px hsl(0, 0%, 0% / 0.1), 0px 2px 4px -1px hsl(0, 0%, 0% / 0.06);
+  --shadow-lg: 0px 10px 15px -3px hsl(0, 0%, 0% / 0.1), 0px 4px 6px -2px hsl(0, 0%, 0% / 0.05);
+  --shadow-xl: 0px 20px 25px -5px hsl(0, 0%, 0% / 0.1), 0px 10px 10px -5px hsl(0, 0%, 0% / 0.04);
+  --shadow-2xl: 0px 25px 50px -12px hsl(0, 0%, 0% / 0.25);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 }
 
 .dark {
-  --background: hsl(222.2, 84%, 4.9%);
-  --foreground: hsl(210, 40%, 98%);
-  --card: hsl(222.2, 47.4%, 11.2%);
-  --card-foreground: hsl(210, 40%, 98%);
-  --popover: hsl(222.2, 47.4%, 11.2%);
-  --popover-foreground: hsl(210, 40%, 98%);
-  --primary: hsl(221.2, 83.2%, 53.3%);
-  --primary-foreground: hsl(210, 40%, 98%);
-  --secondary: hsl(217.2, 32.6%, 17.5%);
-  --secondary-foreground: hsl(210, 40%, 98%);
-  --muted: hsl(217.2, 32.6%, 17.5%);
-  --muted-foreground: hsl(215, 20.2%, 65.1%);
-  --accent: hsl(24.6, 95%, 53.1%);
-  --accent-foreground: hsl(222.2, 84%, 4.9%);
-  --destructive: hsl(0, 62.8%, 30.6%);
-  --destructive-foreground: hsl(210, 40%, 98%);
-  --border: hsl(217.2, 32.6%, 17.5%);
-  --input: hsl(217.2, 32.6%, 17.5%);
-  --ring: hsl(221.2, 83.2%, 53.3%);
-  --sidebar: hsl(222.2, 47.4%, 11.2%);
-  --sidebar-foreground: hsl(210, 40%, 98%);
-  --sidebar-primary: hsl(221.2, 83.2%, 53.3%);
-  --sidebar-primary-foreground: hsl(210, 40%, 98%);
-  --sidebar-accent: hsl(217.2, 32.6%, 17.5%);
-  --sidebar-accent-foreground: hsl(210, 40%, 98%);
-  --sidebar-border: hsl(217.2, 32.6%, 17.5%);
-  --sidebar-ring: hsl(221.2, 83.2%, 53.3%);
+  /* Native calculator colors - dark theme */
+  --background: hsl(0, 0%, 8%);
+  --foreground: hsl(0, 0%, 95%);
+  --card: hsl(0, 0%, 12%);
+  --card-foreground: hsl(0, 0%, 95%);
+  --popover: hsl(0, 0%, 12%);
+  --popover-foreground: hsl(0, 0%, 95%);
+  
+  /* Calculator specific colors */
+  --primary: hsl(211, 100%, 50%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(0, 0%, 25%);
+  --secondary-foreground: hsl(0, 0%, 95%);
+  --muted: hsl(0, 0%, 18%);
+  --muted-foreground: hsl(0, 0%, 65%);
+  --accent: hsl(25, 95%, 53%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(0, 0%, 20%);
+  --input: hsl(0, 0%, 20%);
+  --ring: hsl(211, 100%, 50%);
+  
+  /* Calculator button colors - dark theme */
+  --number-bg: hsl(0, 0%, 20%);
+  --number-hover: hsl(0, 0%, 25%);
+  --number-text: hsl(0, 0%, 95%);
+  --operator-bg: hsl(211, 100%, 50%);
+  --operator-hover: hsl(211, 100%, 55%);
+  --operator-text: hsl(0, 0%, 100%);
+  --function-bg: hsl(0, 0%, 35%);
+  --function-hover: hsl(0, 0%, 40%);
+  --function-text: hsl(0, 0%, 95%);
+  --equals-bg: hsl(25, 95%, 53%);
+  --equals-hover: hsl(25, 95%, 58%);
+  --equals-text: hsl(0, 0%, 100%);
+  
+  --sidebar: hsl(0, 0%, 12%);
+  --sidebar-foreground: hsl(0, 0%, 95%);
+  --sidebar-primary: hsl(211, 100%, 50%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(0, 0%, 18%);
+  --sidebar-accent-foreground: hsl(0, 0%, 95%);
+  --sidebar-border: hsl(0, 0%, 20%);
+  --sidebar-ring: hsl(211, 100%, 50%);
 }
 
 @layer base {
@@ -88,51 +126,145 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Improve text readability for Arabic text */
+  [lang="ar"], .rtl {
+    direction: rtl;
+    text-align: right;
+  }
+
+  /* Better font rendering for monospace numbers */
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.025em;
   }
 }
 
 @layer components {
   .calculator-button {
-    @apply transition-all duration-150 ease-in-out active:scale-95;
+    @apply transition-all duration-200 ease-out active:scale-95 font-semibold text-xl;
+    @apply shadow-md hover:shadow-lg active:shadow-sm;
+    @apply border-0 backdrop-blur-sm;
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
   }
 
   .number-button {
-    @apply bg-card text-card-foreground border border-border;
+    background-color: var(--number-bg);
+    color: var(--number-text);
+    @apply hover:brightness-105 active:brightness-95;
   }
 
   .number-button:hover {
-    @apply bg-muted;
+    background-color: var(--number-hover);
   }
 
   .operator-button {
-    @apply bg-primary text-primary-foreground;
+    background-color: var(--operator-bg);
+    color: var(--operator-text);
+    @apply font-semibold;
   }
 
   .operator-button:hover {
-    @apply opacity-90;
+    background-color: var(--operator-hover);
   }
 
   .function-button {
-    @apply bg-secondary text-secondary-foreground;
+    background-color: var(--function-bg);
+    color: var(--function-text);
+    @apply font-semibold;
   }
 
   .function-button:hover {
-    @apply opacity-90;
+    background-color: var(--function-hover);
   }
 
   .equals-button {
-    @apply bg-accent text-accent-foreground;
+    background-color: var(--equals-bg);
+    color: var(--equals-text);
+    @apply font-bold;
   }
 
   .equals-button:hover {
-    @apply opacity-90;
+    background-color: var(--equals-hover);
   }
 
   .display {
-    @apply bg-card border border-border;
+    @apply bg-card border-0 shadow-inner;
+    background: linear-gradient(145deg, var(--card), var(--muted));
   }
 
   .pressed {
-    @apply scale-95 opacity-80;
+    @apply scale-90 brightness-90;
+    transform: scale(0.9) translateY(1px);
+  }
+  
+  /* Enhanced calculator container */
+  .calculator-container {
+    @apply shadow-2xl border-0 backdrop-blur-lg;
+    background: linear-gradient(145deg, var(--card), var(--background));
+    border: 1px solid hsl(0, 0%, 0% / 0.05);
+  }
+
+  /* Add iOS-style visual enhancements */
+  .calculator-button {
+    border: 1px solid hsl(0, 0%, 0% / 0.08);
+    backdrop-filter: blur(10px);
+  }
+
+  .calculator-button:active {
+    box-shadow: inset 0 2px 4px hsl(0, 0%, 0% / 0.2);
+  }
+
+  /* Gradient enhancements for different button types */
+  .number-button {
+    background: linear-gradient(145deg, var(--number-bg), var(--number-hover));
+    box-shadow: 0 2px 8px hsl(0, 0%, 0% / 0.1), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+  }
+
+  .operator-button {
+    background: linear-gradient(145deg, var(--operator-bg), var(--operator-hover));
+    box-shadow: 0 2px 8px hsl(211, 100%, 50% / 0.3), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+  }
+
+  .function-button {
+    background: linear-gradient(145deg, var(--function-bg), var(--function-hover));
+    box-shadow: 0 2px 8px hsl(0, 0%, 0% / 0.15), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+  }
+
+  .equals-button {
+    background: linear-gradient(145deg, var(--equals-bg), var(--equals-hover));
+    box-shadow: 0 2px 8px hsl(25, 95%, 53% / 0.4), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+  }
+
+  /* Enhanced display with better depth */
+  .display {
+    box-shadow: inset 0 2px 4px hsl(0, 0%, 0% / 0.1), 0 1px 3px hsl(0, 0%, 0% / 0.05);
+    border: 1px solid hsl(0, 0%, 0% / 0.05);
+  }
+
+  /* Smooth transitions for all interactive elements */
+  .calculator-button, .display {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Hover effects with subtle glow */
+  .operator-button:hover {
+    box-shadow: 0 4px 12px hsl(211, 100%, 50% / 0.4), 0 2px 6px hsl(0, 0%, 0% / 0.1);
+  }
+
+  .equals-button:hover {
+    box-shadow: 0 4px 12px hsl(25, 95%, 53% / 0.5), 0 2px 6px hsl(0, 0%, 0% / 0.1);
+  }
+
+  .number-button:hover, .function-button:hover {
+    box-shadow: 0 4px 12px hsl(0, 0%, 0% / 0.15), 0 2px 6px hsl(0, 0%, 0% / 0.1);
   }
 }

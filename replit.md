@@ -5,6 +5,7 @@ This is a full-stack web application built with React (frontend) and Express.js 
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
+Preferred language: Arabic (العربية) for communication and interface elements.
 
 # System Architecture
 

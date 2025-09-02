@@ -51,7 +51,7 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
   };
 
   const getButtonClass = (type: string, action?: string) => {
-    const baseClass = "calculator-button h-14 rounded-lg font-semibold text-lg transition-all duration-150 ease-in-out active:scale-95";
+    const baseClass = "calculator-button h-16 rounded-2xl";
     const pressed = calculator.pressedButton === action ? "pressed" : "";
     
     switch (type) {
@@ -69,7 +69,7 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
   };
 
   return (
-    <div className="grid grid-cols-4 gap-3" data-testid="button-grid">
+    <div className="grid grid-cols-4 gap-4" data-testid="button-grid">
       {/* Row 1: Clear, Delete, Percentage, Division */}
       <button 
         className={getButtonClass('function', 'clear')}
@@ -207,7 +207,7 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
       </button>
       <div className="col-start-4 row-start-5">
         <button 
-          className={cn(getButtonClass('equals', 'equals'), "h-14 w-full")}
+          className={cn(getButtonClass('equals', 'equals'), "h-16 w-full")}
           onClick={() => handleButtonPress('equals')}
           data-testid="button-equals"
         >
