@@ -69,14 +69,14 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
   };
 
   return (
-    <div className="grid grid-cols-4 gap-4" data-testid="button-grid">
-      {/* Row 1: Clear, Delete, Percentage, Division */}
+    <div className="grid grid-cols-4 gap-3" data-testid="button-grid">
+      {/* Row 1: Function buttons */}
       <button 
-        className={getButtonClass('function', 'clear')}
+        className={cn(getButtonClass('function', 'clear'), "col-span-2")}
         onClick={() => handleButtonPress('clear')}
         data-testid="button-clear"
       >
-        C
+        Clear
       </button>
       <button 
         className={getButtonClass('function', 'delete')}
@@ -86,13 +86,6 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
         ⌫
       </button>
       <button 
-        className={getButtonClass('function', 'percentage')}
-        onClick={() => handleButtonPress('percentage')}
-        data-testid="button-percentage"
-      >
-        %
-      </button>
-      <button 
         className={getButtonClass('operator', 'divide')}
         onClick={() => handleButtonPress('divide')}
         data-testid="button-divide"
@@ -100,7 +93,7 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
         ÷
       </button>
 
-      {/* Row 2: 7, 8, 9, Multiplication */}
+      {/* Row 2: 7, 8, 9, Multiply */}
       <button 
         className={getButtonClass('number', '7')}
         onClick={() => handleButtonPress('number', '7')}
@@ -130,7 +123,7 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
         ×
       </button>
 
-      {/* Row 3: 4, 5, 6, Subtraction */}
+      {/* Row 3: 4, 5, 6, Subtract */}
       <button 
         className={getButtonClass('number', '4')}
         onClick={() => handleButtonPress('number', '4')}
@@ -160,7 +153,7 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
         −
       </button>
 
-      {/* Row 4: 1, 2, 3, Equals */}
+      {/* Row 4: 1, 2, 3, Add */}
       <button 
         className={getButtonClass('number', '1')}
         onClick={() => handleButtonPress('number', '1')}
@@ -183,21 +176,14 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
         3
       </button>
       <button 
-        className={getButtonClass('equals', 'equals')}
-        onClick={() => handleButtonPress('equals')}
-        data-testid="button-equals"
-      >
-        =
-      </button>
-
-      {/* Row 5: +, 0, Decimal */}
-      <button 
         className={getButtonClass('operator', 'add')}
         onClick={() => handleButtonPress('add')}
         data-testid="button-add"
       >
         +
       </button>
+
+      {/* Row 5: 0, Decimal, Percentage, Equals */}
       <button 
         className={cn(getButtonClass('number', '0'), "col-span-2")}
         onClick={() => handleButtonPress('number', '0')}
@@ -211,6 +197,13 @@ export default function ButtonGrid({ calculator }: ButtonGridProps) {
         data-testid="button-decimal"
       >
         .
+      </button>
+      <button 
+        className={getButtonClass('equals', 'equals')}
+        onClick={() => handleButtonPress('equals')}
+        data-testid="button-equals"
+      >
+        =
       </button>
     </div>
   );

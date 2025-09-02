@@ -147,13 +147,16 @@
 
 @layer components {
   .calculator-button {
-    @apply transition-all duration-200 ease-out active:scale-95 font-semibold text-xl;
+    @apply transition-all duration-200 ease-out active:scale-95 font-semibold text-lg;
     @apply shadow-md hover:shadow-lg active:shadow-sm;
     @apply border-0 backdrop-blur-sm;
+    @apply focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50;
     font-family: var(--font-mono);
     font-variant-numeric: tabular-nums;
     letter-spacing: -0.02em;
     line-height: 1.2;
+    min-height: 64px;
+    user-select: none;
   }
 
   .number-button {
@@ -223,25 +226,29 @@
     box-shadow: inset 0 2px 4px hsl(0, 0%, 0% / 0.2);
   }
 
-  /* Gradient enhancements for different button types */
+  /* Enhanced button styling with better visual hierarchy */
   .number-button {
     background: linear-gradient(145deg, var(--number-bg), var(--number-hover));
     box-shadow: 0 2px 8px hsl(0, 0%, 0% / 0.1), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+    @apply text-xl font-bold;
   }
 
   .operator-button {
     background: linear-gradient(145deg, var(--operator-bg), var(--operator-hover));
     box-shadow: 0 2px 8px hsl(211, 100%, 50% / 0.3), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+    @apply text-2xl font-bold;
   }
 
   .function-button {
     background: linear-gradient(145deg, var(--function-bg), var(--function-hover));
     box-shadow: 0 2px 8px hsl(0, 0%, 0% / 0.15), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+    @apply text-base font-semibold;
   }
 
   .equals-button {
     background: linear-gradient(145deg, var(--equals-bg), var(--equals-hover));
     box-shadow: 0 2px 8px hsl(25, 95%, 53% / 0.4), 0 1px 3px hsl(0, 0%, 0% / 0.08);
+    @apply text-2xl font-bold;
   }
 
   /* Enhanced display with better depth */
