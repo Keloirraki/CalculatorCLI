@@ -2,6 +2,12 @@
 
 This is a full-stack web application built with React (frontend) and Express.js (backend) that implements a calculator with Arabic/English bilingual support. The application features a modern, responsive design using shadcn/ui components and Tailwind CSS, with PostgreSQL database integration through Drizzle ORM for potential user management functionality.
 
+**Mobile App Configuration:**
+- App Name: Calculatrice
+- Bundle ID: com.calculator.matinmar.app
+- Platforms: iOS and Android via Capacitor
+- Updated: September 2, 2025
+
 # User Preferences
 
 Preferred communication style: Simple, everyday language.

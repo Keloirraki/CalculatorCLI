@@ -1,6 +1,6 @@
 {
-  "appId": "com.calculator.app",
-  "appName": "Calculator",
+  "appId": "com.calculator.matinmar.app",
+  "appName": "Calculatrice",
   "webDir": "dist/public",
   "server": {
     "androidScheme": "https"
@@ -12,6 +12,6 @@
     }
   },
   "ios": {
-    "scheme": "Calculator"
+    "scheme": "Calculatrice"
   }
 }
