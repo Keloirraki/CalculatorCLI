@@ -16,17 +16,6 @@ export default function CalculatorPage() {
 
         <Calculator />
 
-        {/* Calculator Info */}
-        <div className="mt-8 text-center space-y-3 px-4">
-          <div className="text-sm text-muted-foreground leading-relaxed" data-testid="text-arabic-instructions">
-            <span className="font-semibold">مفاتيح مدعومة:</span><br />
-            0-9 للأرقام • + - * / للعمليات • Enter للنتيجة • C للمسح
-          </div>
-          <div className="text-sm text-muted-foreground leading-relaxed" data-testid="text-english-instructions">
-            <span className="font-semibold">Supported keys:</span><br />
-            0-9 for numbers • + - * / for operations • Enter for result • C to clear
-          </div>
-        </div>
       </div>
     </div>
   );
